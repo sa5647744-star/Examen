@@ -664,3 +664,30 @@ button {
     color: #F1897B;
     }
     }
+    .footer {
+        border-top: 1px solid #E4E4E4;
+        padding-block: 30px;
+        max-height: 86px;
+        margin: 0 auto;
+        display: flex;
+        gap: 260px;
+        justify-content: center;
+        max-width: 1170px;
+
+        &__text {
+            @include font-lato(14px, 300);
+            color: #262A3F;
+            opacity: 60%;
+
+        }
+
+        &__color {
+            @include font-lato(14px, 300);
+            color: #262A3F;
+            font-weight: bold;
+        }
+        &__block {
+            display: flex;
+            gap: 12px;
+        }
+    }
